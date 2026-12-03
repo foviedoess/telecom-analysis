@@ -1,7 +1,7 @@
 # telecom-analysis/análisis de clientes ConnectaTel
 
 ## Objetivo
-Realizar un diagnóstico técnico de calidad de datos, limpieza, análisis exploratorio y segmentación de usuarios para ConnectaTel. El propósito es identificar patrones de consumo (llamadas, minutos y mensajes), evaluar el comportamiento entre los planes bsico y premium, detectar valores atípicos (heavy users) y generar recomendaciones accionables para optimizar la oferta comercial de planes.
+Realizar un diagnóstico técnico de calidad de datos, limpieza, análisis exploratorio y segmentación de usuarios para ConnectaTel. El propósito es identificar patrones de consumo (llamadas, minutos y mensajes), evaluar el comportamiento entre los planes basico y premium, detectar valores atípicos (heavy users) y generar recomendaciones accionables para optimizar la oferta comercial de planes.
 
 ## Datasets utilizados
 - **plans.csv	2	Planes actuales:** precio mensual, mensajes y minutos incluidos, GB incluidos y costo por extra. Hay dos planes: basico y premium.
